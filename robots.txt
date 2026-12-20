@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pradeepferozkhan.github.io/PradeepKhan-portfolio/sitemap.xml
