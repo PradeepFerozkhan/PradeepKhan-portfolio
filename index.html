@@ -115,7 +115,7 @@
                         <span class="typing-caret" aria-hidden="true"></span>
                     </p>
                     <p class="hero-copy">
-                        Computer Science postgraduate student and Full Stack Developer with three
+                        Computer Science postgraduate student and Full Stack Developer with two
                         years of internship experience at Qvesys Info Tech. I build responsive web
                         applications across multiple languages, frameworks, and databases.
                     </p>
@@ -125,11 +125,11 @@
                     </div>
                     <div class="hero-stats" aria-label="Career highlights">
                         <div class="hero-stat">
-                            <strong>3 yrs</strong>
+                            <strong>2 yrs</strong>
                             <span>Internship experience</span>
                         </div>
                         <div class="hero-stat">
-                            <strong>19</strong>
+                            <strong>21</strong>
                             <span>Technologies &amp; tools</span>
                         </div>
                         <div class="hero-stat">
@@ -149,6 +149,7 @@
         </header>
 
         <section id="work">
+            <div class="tech-orbit" aria-hidden="true"></div>
             <div class="container">
                 <div class="section-heading reveal">
                     <div>
@@ -187,23 +188,23 @@
                         <img src="assets/technology/react.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>React</figcaption>
                     </figure>
-                    <figure class="tech-logo reveal">
+                    <figure class="tech-logo reveal programming-language">
                         <img src="assets/technology/c.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>C</figcaption>
                     </figure>
-                    <figure class="tech-logo reveal">
+                    <figure class="tech-logo reveal programming-language">
                         <img src="assets/technology/cplusplus.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>C++</figcaption>
                     </figure>
-                    <figure class="tech-logo reveal">
+                    <figure class="tech-logo reveal programming-language">
                         <img src="assets/technology/java.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>Java</figcaption>
                     </figure>
-                    <figure class="tech-logo reveal">
+                    <figure class="tech-logo reveal programming-language">
                         <img src="assets/technology/php.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>PHP</figcaption>
                     </figure>
-                    <figure class="tech-logo reveal">
+                    <figure class="tech-logo reveal programming-language">
                         <img src="assets/technology/python.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>Python</figcaption>
                     </figure>
@@ -234,6 +235,14 @@
                     <figure class="tech-logo reveal">
                         <img src="assets/technology/postgresql.svg" alt="" width="42" height="42" loading="lazy">
                         <figcaption>PostgreSQL</figcaption>
+                    </figure>
+                    <figure class="tech-logo reveal">
+                        <img src="assets/technology/nodejs.svg" alt="" width="42" height="42" loading="lazy">
+                        <figcaption>Node.js</figcaption>
+                    </figure>
+                    <figure class="tech-logo reveal">
+                        <img src="assets/technology/django.svg" alt="" width="42" height="42" loading="lazy">
+                        <figcaption>Django</figcaption>
                     </figure>
                 </div>
             </div>
@@ -356,7 +365,7 @@
                     <div class="eyebrow">About me</div>
                     <h2>Building useful things with code.</h2>
                     <p>
-                        I’m Pradeep Khan, a Full Stack Developer with 3 years of internship
+                        I’m Pradeep Khan, a Full Stack Developer with 2 years of internship
                         experience at Qvesys Info Tech in Kumbakonam. I enjoy building web applications
                         and working across frontend, backend, and database technologies. I’m a curious,
                         adaptable developer who enjoys learning new tools, solving problems logically,
@@ -375,7 +384,7 @@
                         </div>
                         <div class="skill">
                             <span class="skill-icon">FW</span>
-                            <div><strong>Frameworks</strong><span>Spring Boot, Flask</span></div>
+                            <div><strong>Frameworks</strong><span>Spring Boot, Flask, Node.js, Django</span></div>
                         </div>
                         <div class="skill">
                             <span class="skill-icon">DB</span>
@@ -395,7 +404,7 @@
                                     <h3>Full Stack Developer Intern</h3>
                                     <p>Qvesys Info Tech · Kumbakonam</p>
                                 </div>
-                                <span class="resume-duration">3 years</span>
+                                <span class="resume-duration">2 years</span>
                             </article>
                         </div>
 
@@ -493,6 +502,31 @@
                             <address>Mela Street, Balaji Nagar, Annalagraharam, Kumbakonam, Thanjavur, Tamil Nadu, India - 612401</address>
                         </div>
                     </div>
+                </div>
+                <div class="contact-form-panel reveal">
+                    <div class="contact-form-heading">
+                        <div class="eyebrow">Get in touch</div>
+                        <h3>Let’s build something together.</h3>
+                        <p>Send your message using your preferred email app.</p>
+                    </div>
+                    <form id="contact-form">
+                        <div class="contact-form-fields">
+                            <div class="form-field">
+                                <label for="contact-name">Full name</label>
+                                <input id="contact-name" name="name" type="text" placeholder="Enter your full name" autocomplete="name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Email</label>
+                                <input id="contact-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+                            </div>
+                            <div class="form-field form-field-message">
+                                <label for="contact-message">Your message</label>
+                                <textarea id="contact-message" name="message" rows="5" placeholder="Write your message" required></textarea>
+                            </div>
+                        </div>
+                        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">↗</span></button>
+                        <p class="form-status" id="contact-form-status" aria-live="polite"></p>
+                    </form>
                 </div>
                 <div class="contact-map reveal">
                     <iframe

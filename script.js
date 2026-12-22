@@ -63,9 +63,30 @@
             });
         }, { threshold: 0.12 });
 
+        let programmingLanguageIndex = 0;
         document.querySelectorAll(".reveal").forEach((element, index) => {
-            element.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
+            const delay = element.classList.contains("programming-language")
+                ? programmingLanguageIndex++ * 240
+                : Math.min(index % 4, 3) * 70;
+            element.style.transitionDelay = `${delay}ms`;
             revealObserver.observe(element);
+        });
+
+        const contactForm = document.getElementById("contact-form");
+        const contactFormStatus = document.getElementById("contact-form-status");
+
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const formData = new FormData(contactForm);
+            const name = formData.get("name").trim();
+            const email = formData.get("email").trim();
+            const message = formData.get("message").trim();
+            const subject = `Portfolio message from ${name}`;
+            const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+
+            contactFormStatus.textContent = "Your email app should open with your message ready to send.";
+            window.location.href = `mailto:spradeepferozkhan@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         });
 
         document.getElementById("year").textContent = new Date().getFullYear();

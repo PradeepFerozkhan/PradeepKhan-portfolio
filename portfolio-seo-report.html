@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio and SEO Review | Pradeep Khan</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --ink: #111;
+            --muted: #333;
+            --blue: #111;
+            --pale: #fff;
+            --line: #777;
+            --green: #111;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #fff;
+            color: var(--ink);
+            font: 9pt/1.35 "Segoe UI", Arial, sans-serif;
+        }
+        .page {
+            position: relative;
+            width: 210mm;
+            min-height: 297mm;
+            margin: 12mm auto;
+            padding: 18mm 19mm 20mm;
+            background: #fff;
+            page-break-after: always;
+            break-after: page;
+        }
+        .page:last-child { page-break-after: auto; break-after: auto; }
+        .eyebrow {
+            margin: 0 0 4mm;
+            color: var(--blue);
+            font-size: 8pt;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        h1, h2, h3 { line-height: 1.2; }
+        h1 { margin: 0; font-size: 32pt; letter-spacing: -1px; }
+        h2 { margin: 0 0 3.5mm; font-size: 20pt; letter-spacing: -.5px; }
+        h3 { margin: 0 0 1.5mm; font-size: 11pt; }
+        p { margin: 0 0 2mm; }
+        ul, ol { margin: 1mm 0 2.5mm; padding-left: 5mm; }
+        li { margin: 0 0 1mm; }
+        .muted { color: var(--muted); }
+        .small { font-size: 8.5pt; }
+        .cover {
+            display: flex;
+            min-height: 257mm;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #fff;
+        }
+        .cover-top { margin-top: 21mm; }
+        .cover h1 span { color: var(--ink); }
+        .subtitle { max-width: 145mm; margin-top: 7mm; color: var(--muted); font-size: 16pt; }
+        .cover-rule { display: none; }
+        .cover-note {
+            max-width: 150mm;
+            padding: 6mm;
+            border: 0;
+            background: #fff;
+            color: var(--muted);
+        }
+        .cover-bottom { color: var(--muted); font-size: 9pt; }
+        .cover-bottom strong { color: var(--ink); }
+        .callout {
+            margin: 4mm 0;
+            padding: 3mm 4mm;
+            border: 0;
+            border-radius: 0;
+            background: #fff;
+        }
+        .callout.green { border: 0; background: #fff; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+        .card {
+            padding: 3mm;
+            border: 0;
+            border-radius: 0;
+            break-inside: avoid;
+        }
+        .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+        .tag {
+            display: inline-block;
+            margin: 1mm 1mm 1mm 0;
+            padding: 1mm 2mm;
+            border-radius: 0;
+            background: #fff;
+            color: var(--ink);
+            font-size: 8.5pt;
+        }
+        table { width: 100%; margin: 2mm 0 2.5mm; border-collapse: collapse; font-size: 8.2pt; }
+        th, td { padding: 1.6mm 2mm; border: 0; border-bottom: .3mm solid var(--line); text-align: left; vertical-align: top; }
+        th { background: #fff; color: var(--ink); font-size: 8pt; }
+        .metric { color: var(--ink); font-size: 17pt; font-weight: 700; }
+        .footer {
+            position: absolute;
+            right: 19mm;
+            bottom: 9mm;
+            left: 19mm;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 2mm;
+            color: var(--muted);
+            font-size: 8pt;
+        }
+        .section-label { margin: 3mm 0 1.5mm; color: var(--ink); font-size: 8pt; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+        .priority { color: var(--ink); font-weight: 700; }
+        .source { overflow-wrap: anywhere; color: var(--muted); font-size: 8pt; }
+        @page { size: A4; margin: 0; }
+        @media print {
+            body { background: #fff; }
+            .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <section class="page cover">
+        <div class="cover-top">
+            <p class="eyebrow">Portfolio review · Search visibility guide</p>
+            <h1>Portfolio &amp;<br><span>SEO Review</span></h1>
+            <p class="subtitle">A practical, evidence-based review of Pradeep Khan’s developer portfolio</p>
+            <div class="cover-rule"></div>
+            <p class="muted">What the portfolio communicates, which search terms it currently supports, and how to improve its chances of being found on Google.</p>
+            <div class="cover-note">
+                <strong>Important:</strong> This report reviews the website files and their SEO setup. It does not claim live Google rankings, indexing status, traffic, or Search Console performance. Those require live search and account data.
+            </div>
+        </div>
+        <div class="cover-bottom">
+            <p><strong>Prepared for:</strong> Pradeep Khan</p>
+            <p><strong>Primary website listed in the source:</strong><br><span class="source">https://pradeepferozkhan.github.io/PradeepKhan-portfolio/</span></p>
+        </div>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>01</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">01 · Overview</p>
+        <h2>Executive summary</h2>
+        <p>The portfolio presents Pradeep Khan as a Full Stack Developer and Computer Science postgraduate student based in Kumbakonam, Tamil Nadu. It combines a skills overview, training and participation certificates, experience, education, personal strengths, and contact options in a single responsive page.</p>
+        <div class="grid">
+            <div class="card">
+                <p class="metric">Good foundation</p>
+                <p class="muted">The page has a descriptive title and summary, a canonical URL, index/follow instructions, social-sharing metadata, structured Person and WebSite data, and a one-URL XML sitemap.</p>
+            </div>
+            <div class="card">
+                <p class="metric">Clear identity</p>
+                <p class="muted">Name variations, developer role, location, education, skills, certificates, and professional profile links help visitors understand who the site represents.</p>
+            </div>
+        </div>
+        <p class="section-label">Most important next steps</p>
+        <ol>
+            <li><strong>Choose one primary domain.</strong> The page links to GitHub Pages, Netlify, and Vercel, but its canonical tag and sitemap point to GitHub Pages. Keep all versions aligned and avoid competing duplicate copies.</li>
+            <li><strong>Verify the site in Google Search Console.</strong> Check whether the canonical URL is indexed, inspect search queries, submit the sitemap, and monitor impressions and clicks.</li>
+            <li><strong>Add evidence of work.</strong> A few detailed project case studies—with the problem, your contribution, tools, screenshots, and a working demo or repository—would make the portfolio more useful to both recruiters and search engines.</li>
+            <li><strong>Strengthen relevant profile links.</strong> Keep the LinkedIn profile consistent with the website and add other genuine professional profiles or project references where available.</li>
+        </ol>
+        <div class="callout green"><strong>Bottom line:</strong> The portfolio already contains core technical SEO elements. Better Google visibility will depend on crawlability, useful and distinctive content, a consistent primary URL, relevant links, and actual search performance over time—not on adding a hidden keyword list.</div>
+        <p class="section-label">What this report can and cannot establish</p>
+        <div class="grid">
+            <div class="card"><h3>Established from the files</h3><p class="muted">On-page wording, page structure, metadata, structured data, sitemap contents, visible hosting links, and portfolio topics.</p></div>
+            <div class="card"><h3>Not established from the files</h3><p class="muted">Whether Google has indexed the page, its current position for any query, search volume, backlinks, visitor numbers, or the performance of any hosting deployment.</p></div>
+        </div>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>02</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">02 · Portfolio details</p>
+        <h2>What the portfolio contains</h2>
+        <div class="grid">
+            <div class="card"><h3>Professional profile</h3><p>Full Stack Developer; Computer Science postgraduate student; three years of internship experience at Qvesys Info Tech in Kumbakonam.</p></div>
+            <div class="card"><h3>Education</h3><p>M.Sc. Computer Science (2025–2027, currently pursuing) and B.Sc. Computer Science at Government Arts College (Autonomous), Kumbakonam (2022–2025).</p></div>
+            <div class="card"><h3>Technical skills shown</h3><p>Frontend: HTML5, CSS3, Bootstrap, JavaScript, JSON, jQuery, React. Languages: C, C++, Java, PHP, Python. Frameworks: Spring Boot and Flask.</p></div>
+            <div class="card"><h3>Data and cloud</h3><p>MySQL, SQLite, PostgreSQL, Google Cloud (basics), and APIs (basics). The report preserves the qualification “basics” where the portfolio uses it.</p></div>
+            <div class="card"><h3>Certificates and activities</h3><p>Google Cloud Computing, Java Full Stack training, Java Backend Developer Challenge, Prime Code Champ contest, Qvesys Full Stack training, an industrial visit, and a Tamil Nadu pledge participation certificate.</p></div>
+            <div class="card"><h3>Contact and location</h3><p>Public contact links, LinkedIn, a location map, and Kumbakonam / Tamil Nadu location references help visitors connect and understand the local context.</p></div>
+        </div>
+        <p class="section-label">Current SEO elements found in the website files</p>
+        <table>
+            <thead><tr><th>Element</th><th>Current implementation</th><th>Practical meaning</th></tr></thead>
+            <tbody>
+                <tr><td>Page title</td><td>“Pradeep Khan S Portfolio | Full Stack Developer, Kumbakonam”</td><td>Summarizes the person, portfolio, role, and location in the browser/search title.</td></tr>
+                <tr><td>Description</td><td>Names Pradeep Khan, the developer role, Kumbakonam, Tamil Nadu, skills, experience, education, and certificates.</td><td>A useful page summary; Google may choose a different snippet for a particular search.</td></tr>
+                <tr><td>Indexing directive</td><td><code>index, follow</code></td><td>Allows search engines to index the page and follow its links; it does not guarantee indexing.</td></tr>
+                <tr><td>Canonical URL</td><td>GitHub Pages portfolio URL</td><td>Signals which URL is preferred when similar copies exist. It is a hint, not an absolute guarantee.</td></tr>
+                <tr><td>Structured data</td><td>Schema.org WebSite and Person, including name variants, job title, location, LinkedIn, and technologies.</td><td>Supplies machine-readable context. Correct structured data does not guarantee a special Google result.</td></tr>
+                <tr><td>Social metadata</td><td>Open Graph and Twitter title, description, image-card type, and site URL information.</td><td>Supports a more informative preview when the URL is shared on compatible platforms.</td></tr>
+                <tr><td>Sitemap</td><td>One URL, with a last-modified date of 20 December 2026.</td><td>Helps discovery; it does not itself improve rankings or guarantee crawling.</td></tr>
+                <tr><td>Page content</td><td>One-page sections for skills, certificates, about, experience, education, and contact.</td><td>Provides real, relevant text and clear navigation through section links.</td></tr>
+            </tbody>
+        </table>
+        <div class="callout"><strong>Technical note:</strong> The checked workspace contains an <code>index.html</code>, <code>styles.css</code>, <code>script.js</code>, and <code>sitemap.xml</code>. No <code>robots.txt</code> file was present in the inspected project listing. Confirm deployment behavior before adding one; a robots file should not accidentally block important resources.</div>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>03</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">03 · SEO and search terms</p>
+        <h2>SEO explained, and how it is used here</h2>
+        <p><strong>Search Engine Optimization (SEO)</strong> is the practice of making a website easy for search engines to discover, understand, and present to people who are looking for relevant information. It also improves the usefulness of the page for those visitors. SEO is not a switch that guarantees a particular position.</p>
+        <div class="grid">
+            <div class="card"><h3>Technical SEO</h3><p class="muted">Helps search engines access and interpret the site: crawlable pages, mobile-friendly delivery, correct canonical URLs, secure hosting, and a sitemap.</p></div>
+            <div class="card"><h3>On-page SEO</h3><p class="muted">Explains the page topic through its title, headings, readable copy, links, image descriptions, and structured data.</p></div>
+            <div class="card"><h3>Off-page signals</h3><p class="muted">Reputation and discovery signals from relevant, genuine references—such as professional profiles, project pages, and trusted links.</p></div>
+            <div class="card"><h3>Experience and usefulness</h3><p class="muted">A clear, fast, mobile-usable page with original evidence helps visitors understand the person and take the next step.</p></div>
+        </div>
+        <p class="section-label">Keywords already present or strongly supported</p>
+        <p class="muted">These are phrases and entities found in the page metadata, visible copy, or structured data—not a hidden “meta keywords” list.</p>
+        <table>
+            <thead><tr><th>Theme</th><th>Current terms / entities</th><th>Where they appear</th></tr></thead>
+            <tbody>
+                <tr><td>Name and identity</td><td>Pradeep Khan; Pradeep Khan S; Pradeep Feroz Khan; Feroz Khan; SPK</td><td>Title, description, page copy, Person structured data. Use alternate names accurately and consistently.</td></tr>
+                <tr><td>Role</td><td>Full Stack Developer; Full Stack Developer Intern</td><td>Title, hero section, profile, experience, structured data, and meta description.</td></tr>
+                <tr><td>Location</td><td>Kumbakonam; Tamil Nadu; India</td><td>Title, page copy, contact context, and structured address data.</td></tr>
+                <tr><td>Education</td><td>M.Sc. Computer Science; B.Sc. Computer Science</td><td>About and education sections.</td></tr>
+                <tr><td>Technologies</td><td>Java, React, Spring Boot, Python, PHP, JavaScript, HTML, CSS, MySQL, SQLite, PostgreSQL, Flask, Google Cloud</td><td>Visible skills and technology list; some terms also appear in structured data.</td></tr>
+                <tr><td>Experience</td><td>Internship experience; Qvesys Info Tech; web applications</td><td>Hero summary, About, and experience section.</td></tr>
+            </tbody>
+        </table>
+        <div class="callout"><strong>Important:</strong> There is no need to add a <code>meta keywords</code> tag. Google does not use it as a web-ranking signal. Use accurate phrases naturally in useful visible content instead of repeating them unnaturally.</div>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>04</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">04 · Google search keywords</p>
+        <h2>Keywords to search on Google</h2>
+        <p>Search each phrase in the middle column separately in Google Search. These suggestions are based on the facts shown in the portfolio; they are not measured search-volume terms, guaranteed traffic sources, or confirmed rankings.</p>
+        <table>
+            <thead><tr><th>Priority</th><th>Type this phrase into Google</th><th>Why it fits / how to support it</th></tr></thead>
+            <tbody>
+                <tr><td class="priority">High · branded</td><td>Pradeep Khan; Pradeep Khan portfolio; Pradeep Portfolio</td><td>Branded searches for the portfolio and its owner. Keep the owner’s name consistent across the page title, opening content, LinkedIn, and professional profiles.</td></tr>
+                <tr><td class="priority">High · local</td><td>Pradeep Khan Kumbakonam; Full Stack Developer in Kumbakonam</td><td>Combines the portfolio owner or role with the stated location. Include Kumbakonam naturally in the introduction or About section.</td></tr>
+                <tr><td class="priority">High · role</td><td>Pradeep Khan Full Stack Developer</td><td>Connects the owner’s name with the main professional role. Keep both details accurate and consistent across public profiles.</td></tr>
+                <tr><td>Relevant</td><td>Java Full Stack Developer Kumbakonam</td><td>Supported by the Java Full Stack training and listed Java/Spring Boot skills. Add project evidence before presenting it as a specialization.</td></tr>
+                <tr><td>Relevant</td><td>React developer portfolio Kumbakonam</td><td>React appears in the listed skills. A real React project case study would strengthen this topic.</td></tr>
+                <tr><td>Relevant</td><td>Computer Science postgraduate developer Tamil Nadu</td><td>Matches the current M.Sc. study and location; phrase it naturally rather than as a keyword string.</td></tr>
+                <tr><td>Long-tail</td><td>Full Stack Developer portfolio with Java and React</td><td>Fits the portfolio’s combination of role and technologies. Show the technologies in a project context, not only as a list.</td></tr>
+            </tbody>
+        </table>
+        <p class="section-label">How to use them well</p>
+        <ul>
+            <li>Write for the person who is hiring or collaborating with you. One clear introduction is better than a long list of repeated phrases.</li>
+            <li>Use the most important role and location in the page title and opening paragraph where accurate. Current title already includes both.</li>
+            <li>Give each project its own descriptive heading and explain your role, tools, outcome, and links. Only claim skills you can demonstrate.</li>
+            <li>Use descriptive link text such as “View Java Full Stack certificate” and meaningful image alternatives for informative images.</li>
+            <li>Keep the current professional name consistent on the website, LinkedIn, GitHub, and other profiles. Avoid presenting unrelated name variants as separate identities.</li>
+        </ul>
+        <div class="callout"><strong>Focus first on branded and local searches.</strong> A personal portfolio competing for a broad phrase such as “Full Stack Developer” faces many established pages. A person’s name, role, and genuine local or project context are more specific starting points, but no position can be promised.</div>
+        <p class="section-label">Possible project-page outline</p>
+        <div class="card"><p><strong>Project name → problem → your contribution → technologies → key features → screenshots → live demo / source code → what you learned.</strong> Publish only truthful details and do not expose credentials, private customer data, or confidential employer information.</p></div>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>05</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">05 · Google visibility</p>
+        <h2>How ranking works—and what to expect</h2>
+        <p>Google generally needs to discover a URL, crawl it, decide whether it can be indexed, and then choose whether and where it is useful for a particular search. A page may be indexed without ranking near the top. Rankings vary by query, location, language, device, competition, and time.</p>
+        <table>
+            <thead><tr><th>Stage</th><th>What it means for this portfolio</th><th>How to check / improve</th></tr></thead>
+            <tbody>
+                <tr><td>1 · Discovery</td><td>Google finds the URL through links or a sitemap.</td><td>Keep the sitemap reachable; link to the canonical portfolio from genuine public profiles.</td></tr>
+                <tr><td>2 · Crawling</td><td>Googlebot can fetch the page and its important resources.</td><td>Check the deployed URL, HTTPS, mobile rendering, and that no robots rule blocks the page or assets.</td></tr>
+                <tr><td>3 · Indexing</td><td>Google may store and understand the canonical page.</td><td>Use Search Console URL Inspection to see Google’s selected canonical and any indexing issue.</td></tr>
+                <tr><td>4 · Relevance</td><td>Google evaluates whether the page answers a particular search.</td><td>Use specific, factual content, clear headings, and project examples that demonstrate the role and skills.</td></tr>
+                <tr><td>5 · Results position</td><td>Eligible pages compete with other results for that search and user.</td><td>Track query-level impressions, clicks, and average position in Search Console. Improve useful content and relevant reputation signals.</td></tr>
+            </tbody>
+        </table>
+        <div class="callout"><strong>Can I say which position it will appear at?</strong> No—not from the portfolio source code, and no ethical SEO provider can guarantee an exact Google position. This review has not queried live Google results or Search Console. Search results change, and the same page can have different positions for different queries.</div>
+        <p class="section-label">Realistic position expectations</p>
+        <ul>
+            <li><strong>Personal-name searches:</strong> A clear, consistent identity and credible profiles can help Google associate the site with the person. The actual result depends on name competition and identity signals.</li>
+            <li><strong>Role + local searches:</strong> The role and Kumbakonam/Tamil Nadu are directly represented. Helpful project evidence and relevant references can make the page more distinctive.</li>
+            <li><strong>Broad technology searches:</strong> Terms such as “Java developer” or “React developer” are competitive. A skill list alone is unlikely to distinguish a page from established profiles and project resources.</li>
+            <li><strong>Featured or enhanced results:</strong> Structured data can clarify identity, but it does not guarantee a knowledge panel, rich result, or special placement.</li>
+        </ul>
+        <p class="section-label">What ranking data should be used</p>
+        <p>Use Google Search Console’s Performance report for the exact canonical property. Review queries, impressions, clicks, click-through rate, and average position over a meaningful date range. Treat average position as an aggregate—not a fixed rank seen by every searcher. Use URL Inspection to confirm indexing and canonical selection. Without this data, any numeric position or ranking timeline would be speculation.</p>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>06</span></div>
+    </section>
+
+    <section class="page">
+        <p class="eyebrow">06 · Action plan</p>
+        <h2>Recommended improvement plan</h2>
+        <table>
+            <thead><tr><th>Order</th><th>Action</th><th>Completion check</th></tr></thead>
+            <tbody>
+                <tr><td>1</td><td>Choose the preferred live domain and make the GitHub Pages, Netlify, and Vercel setup consistent. If copies remain public, use appropriate redirects where available and ensure canonical signals agree.</td><td>Each version resolves or points clearly to the same preferred URL; Search Console reports the intended canonical.</td></tr>
+                <tr><td>2</td><td>Add and verify the site property in Google Search Console; inspect the canonical URL and submit the XML sitemap.</td><td>URL Inspection shows crawl/index status and Search Console begins reporting data.</td></tr>
+                <tr><td>3</td><td>Publish two or three truthful, detailed project case studies with screenshots and working links where possible.</td><td>Each project explains the problem, personal contribution, technology, and outcome.</td></tr>
+                <tr><td>4</td><td>Review the contact and location details for accuracy and decide which personal details should be public.</td><td>Public information is intentional, consistent, and up to date.</td></tr>
+                <tr><td>5</td><td>Check mobile usability, loading performance, broken links, certificate links, image descriptions, and accessibility.</td><td>Test the deployed site on mobile and desktop; fix issues that block visitors or crawling.</td></tr>
+                <tr><td>6</td><td>Keep the sitemap limited to canonical, indexable URLs and update last-modified dates only when page content meaningfully changes.</td><td>Sitemap is valid and its URL matches the chosen domain.</td></tr>
+                <tr><td>7</td><td>Earn relevant references naturally through professional profiles, project repositories, event pages, and legitimate collaborations.</td><td>Links are genuine and useful; avoid paid link schemes or automated link building.</td></tr>
+            </tbody>
+        </table>
+        <p class="section-label">Suggested page copy (edit to remain accurate)</p>
+        <div class="card">
+            <p><strong>“I’m Pradeep Khan, a Full Stack Developer and Computer Science postgraduate student based in Kumbakonam, Tamil Nadu. I have three years of internship experience at Qvesys Info Tech and build web applications using technologies including Java, JavaScript, React, Spring Boot, Python, and relational databases. Explore my projects, skills, education, and certificates.”</strong></p>
+            <p class="small muted">Use this only if every statement remains accurate. Add links to project evidence; do not imply professional proficiency beyond your real experience.</p>
+        </div>
+        <p class="section-label">Final assessment</p>
+        <p>The portfolio has a solid starter SEO setup and clearly identifies its owner, role, location, education, and technology interests. Its strongest opportunity is to move from listing skills to demonstrating them through original project work, while consolidating the public domain and measuring performance in Search Console.</p>
+        <p class="small muted"><strong>Scope and sources:</strong> This report was prepared from the project’s <code>index.html</code>, <code>sitemap.xml</code>, <code>script.js</code>, <code>styles.css</code>, and listed assets. No live search ranking, Google Search Console, analytics, backlink, or hosting configuration data was supplied. Recommendations are general SEO guidance and are not a ranking guarantee.</p>
+        <div class="footer"><span>Portfolio and SEO Review</span><span>07</span></div>
+    </section>
+</body>
+</html>
